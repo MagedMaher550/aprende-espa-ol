@@ -53,6 +53,7 @@ import grammar_lesson_55 from "./lesson-55"
 import grammar_lesson_56 from "./lesson-56"
 import grammar_lesson_57 from "./lesson-57"
 import grammar_lesson_58 from "./lesson-58"
+import grammar_lesson_59 from "./lesson-59"
 
 export interface GrammarLesson {
   slug: string
@@ -832,5 +833,13 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
     description: "Review HABER as an auxiliary in the present perfect, pluperfect, perfect subjunctive, and future perfect.",
     searchContent: `haber auxiliar participio pasado tiempos compuestos pretérito perfecto de indicativo he has ha hemos habéis han pretérito pluscuamperfecto había habías habíamos habíais habían pretérito perfecto de subjuntivo haya hayas hayamos hayáis hayan futuro perfecto habré habrás habrá habremos habréis habrán`,
     component: grammar_lesson_58,
+  },
+  {
+    slug: "lesson-59-los-usos-de-por-y-para",
+    title: "Lesson 59: Los usos de POR y PARA",
+    level: "B1.1",
+    description: "Learn the uses of POR and PARA, compare their meanings, and review common expressions.",
+    searchContent: `por para preposiciones causa motivo medio método movimiento duración intercambio precio voz pasiva frecuencia proporción finalidad objetivo destino destinatario fecha límite punto de vista opinión empleo comparación uso adecuación por supuesto por ejemplo por lo tanto por eso por cierto por fin por ahora por casualidad por lo menos por si acaso para siempre para nada para empezar para terminar para entonces para colmo para variar`,
+    component: grammar_lesson_59,
   },
 ];
