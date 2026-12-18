@@ -54,6 +54,7 @@ import grammar_lesson_56 from "./lesson-56"
 import grammar_lesson_57 from "./lesson-57"
 import grammar_lesson_58 from "./lesson-58"
 import grammar_lesson_59 from "./lesson-59"
+import grammar_lesson_60 from "./lesson-60"
 
 export interface GrammarLesson {
   slug: string
@@ -841,5 +842,13 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
     description: "Learn the uses of POR and PARA, compare their meanings, and review common expressions.",
     searchContent: `por para preposiciones causa motivo medio método movimiento duración intercambio precio voz pasiva frecuencia proporción finalidad objetivo destino destinatario fecha límite punto de vista opinión empleo comparación uso adecuación por supuesto por ejemplo por lo tanto por eso por cierto por fin por ahora por casualidad por lo menos por si acaso para siempre para nada para empezar para terminar para entonces para colmo para variar`,
     component: grammar_lesson_59,
+  },
+  {
+    slug: "lesson-60-las-perifrasis-verbales",
+    title: "Lesson 60: Las perífrasis verbales",
+    level: "B1.1",
+    description: "Learn Spanish verbal periphrases with infinitives, gerunds, and participles to express plans, obligation, beginning, continuity, and completion.",
+    searchContent: `perífrasis verbales verbo auxiliar verbo principal infinitivo gerundio participio obligación intención comienzo continuidad finalización ir a tener que haber de haber que deber deber de empezar comenzar ponerse echarse romper estar a punto acabar volver dejar llevar tiempo sin acabar por estar seguir ir andar dar por quedar probabilidad repetición interrupción duración acciones completadas`,
+    component: grammar_lesson_60,
   },
 ];
