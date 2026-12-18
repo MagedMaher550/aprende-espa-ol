@@ -798,7 +798,7 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
     slug: "lesson-54-oraciones-causales",
     title: "Lesson 54: Las oraciones causales",
-    level: "B1.1",
+    level: "B1.2",
     description: "Learn to explain causes and choose between Spanish causal connectors in everyday and formal contexts.",
     searchContent: `oraciones causales causa motivo por qué porque como debido a debido a que a causa de a causa de que por puesto que dado que ya que indicativo sustantivo infinitivo adjetivo`,
     component: grammar_lesson_54,
@@ -806,7 +806,7 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
     slug: "lesson-55-agradecer-y-disculparse",
     title: "Lesson 55: Agradecer y disculparse",
-    level: "B1.1",
+    level: "B1.2",
     description: "Express gratitude, apologize, and ask for forgiveness with the infinitive and subjunctive.",
     searchContent: `agradecer agradecimiento muchas gracias por infinitivo sustantivo estar agradecido agradecida te le agradezco que subjuntivo disculparse siento mucho infinitivo subjuntivo pedir disculpas perdón tratamiento formal informal`,
     component: grammar_lesson_55,
@@ -814,7 +814,7 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
     slug: "lesson-56-el-preterito-perfecto-de-subjuntivo",
     title: "Lesson 56: El pretérito perfecto de subjuntivo",
-    level: "B1.1",
+    level: "B1.3",
     description: "Learn to form and use the Spanish present perfect subjunctive to express wishes, emotions, doubts, opinions, and evaluations about completed actions.",
     searchContent: `pretérito perfecto de subjuntivo haber presente de subjuntivo haya hayas hayamos hayáis hayan participio hablado hecho escrito dicho abierto muerto vuelto puesto visto resuelto deseos esperanzas emociones sentimientos dudas incertidumbre opiniones valoraciones indicativo presente diferencia ejercicios soluciones`,
     component: grammar_lesson_56,
@@ -822,7 +822,7 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
     slug: "lesson-57-el-futuro-perfecto-de-indicativo",
     title: "Lesson 57: El Futuro Perfecto de Indicativo",
-    level: "B1.1",
+    level: "B1.3",
     description: "Learn to form and use the Spanish future perfect for actions completed before a future moment.",
     searchContent: `futuro perfecto de indicativo haber futuro simple habré habrás habrá habremos habréis habrán participio pasado -ar -ado -er -ido -ir terminado hablado comer vivido expresiones temporales mañana para entonces antes de cuando futuro`,
     component: grammar_lesson_57,
@@ -830,7 +830,7 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
     slug: "lesson-58-los-diferentes-usos-del-verbo-haber",
     title: "Lesson 58: Los diferentes usos del verbo HABER",
-    level: "B1.1",
+    level: "B1.3",
     description: "Review HABER as an auxiliary in the present perfect, pluperfect, perfect subjunctive, and future perfect.",
     searchContent: `haber auxiliar participio pasado tiempos compuestos pretérito perfecto de indicativo he has ha hemos habéis han pretérito pluscuamperfecto había habías habíamos habíais habían pretérito perfecto de subjuntivo haya hayas hayamos hayáis hayan futuro perfecto habré habrás habrá habremos habréis habrán`,
     component: grammar_lesson_58,
@@ -838,7 +838,7 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
     slug: "lesson-59-los-usos-de-por-y-para",
     title: "Lesson 59: Los usos de POR y PARA",
-    level: "B1.1",
+    level: "B1.4",
     description: "Learn the uses of POR and PARA, compare their meanings, and review common expressions.",
     searchContent: `por para preposiciones causa motivo medio método movimiento duración intercambio precio voz pasiva frecuencia proporción finalidad objetivo destino destinatario fecha límite punto de vista opinión empleo comparación uso adecuación por supuesto por ejemplo por lo tanto por eso por cierto por fin por ahora por casualidad por lo menos por si acaso para siempre para nada para empezar para terminar para entonces para colmo para variar`,
     component: grammar_lesson_59,
@@ -846,7 +846,7 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
   {
     slug: "lesson-60-las-perifrasis-verbales",
     title: "Lesson 60: Las perífrasis verbales",
-    level: "B1.1",
+    level: "B1.4",
     description: "Learn Spanish verbal periphrases with infinitives, gerunds, and participles to express plans, obligation, beginning, continuity, and completion.",
     searchContent: `perífrasis verbales verbo auxiliar verbo principal infinitivo gerundio participio obligación intención comienzo continuidad finalización ir a tener que haber de haber que deber deber de empezar comenzar ponerse echarse romper estar a punto acabar volver dejar llevar tiempo sin acabar por estar seguir ir andar dar por quedar probabilidad repetición interrupción duración acciones completadas`,
     component: grammar_lesson_60,
