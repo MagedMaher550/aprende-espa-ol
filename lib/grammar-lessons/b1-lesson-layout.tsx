@@ -4,9 +4,9 @@ export function B1Card({ children, className = "" }: { children: ReactNode; clas
   return <article className={`rounded-[26px] border border-border/70 bg-muted/10 p-5 shadow-sm sm:p-6 lg:p-8 ${className}`}>{children}</article>;
 }
 
-export function B1Heading({ lesson, title, subtitle }: { lesson: number; title: string; subtitle: string }) {
+export function B1Heading({ lesson, title, subtitle, level = "B1.1" }: { lesson: number; title: string; subtitle: string; level?: string }) {
   return <section className="rounded-[30px] border border-border/70 bg-muted/15 p-5 shadow-sm sm:p-8 lg:p-10">
-    <p className="text-xs font-black uppercase tracking-[.18em] text-indigo-600">B1.1 · Lesson {lesson}</p>
+    <p className="text-xs font-black uppercase tracking-[.18em] text-indigo-600">{level} · Lesson {lesson}</p>
     <h1 className="mt-3 text-3xl font-black tracking-tight sm:text-4xl">{title}</h1>
     <p className="mt-3 max-w-3xl text-sm leading-7 text-muted-foreground sm:text-base">{subtitle}</p>
   </section>;

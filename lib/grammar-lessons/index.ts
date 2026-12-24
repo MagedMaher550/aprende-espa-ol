@@ -55,6 +55,9 @@ import grammar_lesson_57 from "./lesson-57"
 import grammar_lesson_58 from "./lesson-58"
 import grammar_lesson_59 from "./lesson-59"
 import grammar_lesson_60 from "./lesson-60"
+import grammar_lesson_61 from "./lesson-61"
+import grammar_lesson_62 from "./lesson-62"
+import grammar_lesson_63 from "./lesson-63"
 
 export interface GrammarLesson {
   slug: string
@@ -850,5 +853,29 @@ export const GRAMMAR_LESSONS: GrammarLesson[] = [
     description: "Learn Spanish verbal periphrases with infinitives, gerunds, and participles to express plans, obligation, beginning, continuity, and completion.",
     searchContent: `perífrasis verbales verbo auxiliar verbo principal infinitivo gerundio participio obligación intención comienzo continuidad finalización ir a tener que haber de haber que deber deber de empezar comenzar ponerse echarse romper estar a punto acabar volver dejar llevar tiempo sin acabar por estar seguir ir andar dar por quedar probabilidad repetición interrupción duración acciones completadas`,
     component: grammar_lesson_60,
+  },
+  {
+    slug: "lesson-61-conectores-consecutivos",
+    title: "Lesson 61: Conectores consecutivos",
+    level: "B1.4",
+    description: "Learn Spanish consequence connectors and when they take the indicative or subjunctive.",
+    searchContent: `conectores consecutivos consecuencia resultado así que por eso por esta razón entonces por lo tanto por consiguiente de modo que de manera que de ahí que indicativo subjuntivo formal`,
+    component: grammar_lesson_61,
+  },
+  {
+    slug: "lesson-62-el-pronombre-se",
+    title: "Lesson 62: El pronombre SE",
+    level: "B1.4",
+    description: "Study the reflexive, impersonal, passive, reciprocal, and accidental uses of se.",
+    searchContent: `pronombre se reflexivo impersonal pasivo pasiva refleja recíproco accidental complemento indirecto CI sujeto paciente verbo concordancia`,
+    component: grammar_lesson_62,
+  },
+  {
+    slug: "lesson-63-conectores-discursivos",
+    title: "Lesson 63: Los conectores en español",
+    level: "B1.4",
+    description: "Organize Spanish ideas with connectors for addition, contrast, cause, consequence, purpose, time, condition, examples, conclusions, and opinions.",
+    searchContent: `conectores discursivos adición oposición contraste consecutivos consecuencia causales causa finalidad objetivo temporales tiempo condición ejemplificación conclusión resumen opinión argumentación subjuntivo indicativo`,
+    component: grammar_lesson_63,
   },
 ];
